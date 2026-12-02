@@ -144,7 +144,7 @@ const PROJECTS = [
     tag: 'MULTI-TENANT SAAS',
     title: 'COVIS AI',
     description:
-      "An AI-powered platform for client management, tasks, business development, and onboarding, currently used by 50+ companies and 100+ individuals. Its Chrome extension scrapes LinkedIn profiles and Upwork jobs and scores each against the user's own profile. Frontend across tenants and user roles.",
+      "An AI-powered platform for client management, tasks, business development, and onboarding, currently used by 50+ companies and 100+ individuals. Its Chrome extension scrapes LinkedIn profiles and Upwork jobs and scores each against the user's own profile. An Upwork MCP integration sends proposals directly to clients from inside the system. Frontend across tenants and user roles.",
     chips: ['Next.js', 'JavaScript', 'Tailwind CSS', 'Shadcn', 'RTK Query', 'Sentry', 'Chrome Extension', 'Web Scraping'],
     ctas: [{ label: 'Visit COVIS AI', href: 'https://covis.ai/' }],
     type: 'product',
