@@ -144,7 +144,7 @@ const PROJECTS = [
     tag: 'MULTI-TENANT SAAS',
     title: 'COVIS AI',
     description:
-      "An AI-powered platform for client management, tasks, business development, and onboarding. Its Chrome extension scrapes LinkedIn profiles and Upwork jobs and scores each against the user's own profile. Frontend across tenants and user roles.",
+      "An AI-powered platform for client management, tasks, business development, and onboarding, currently used by 50+ companies and 100+ individuals. Its Chrome extension scrapes LinkedIn profiles and Upwork jobs and scores each against the user's own profile. Frontend across tenants and user roles.",
     chips: ['Next.js', 'JavaScript', 'Tailwind CSS', 'Shadcn', 'RTK Query', 'Sentry', 'Chrome Extension', 'Web Scraping'],
     ctas: [{ label: 'Visit COVIS AI', href: 'https://covis.ai/' }],
     type: 'product',
@@ -156,9 +156,10 @@ const PROJECTS = [
     tag: 'HEALTHCARE PLATFORM',
     title: 'Ogow Health',
     description:
-      'A national child-immunization platform for Somalia. Hospitals and clinics record newborn vaccinations and dose histories in one place, giving health officials a clear view of coverage across the country.',
+      'A national child-immunization platform for Somalia. Hospitals and clinics record newborn vaccinations and dose histories in one place, giving health officials a clear view of coverage across the country. 500+ clinics are registered in the system.',
     chips: ['React.js', 'Redux', 'Axios', 'Tailwind CSS'],
     ctas: [{ label: 'Visit Ogow Health', href: 'https://ogowhealth.com/en/' }],
+    showFullDescription: true,
     type: 'product',
     image: { src: '/ogow-health.jpg', alt: 'Ogow Health, digital health platform' },
   },
