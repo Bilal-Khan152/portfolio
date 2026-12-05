@@ -10,7 +10,7 @@ const tickerItems = [
 ];
 
 const facts = [
-  { label: 'Experience', value: '2 years' },
+  { label: 'Experience', value: '2+ years' },
   { label: 'Focus', value: 'Product engineering' },
 ];
 

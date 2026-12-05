@@ -93,7 +93,7 @@ export default function Footer() {
                   onClick={() => setResumeOpen(true)}
                   className="inline-flex cursor-pointer items-center gap-2 border border-white/30 text-white font-sans font-bold text-sm px-6 py-3.5 transition-colors hover:border-white/60"
                 >
-                  View résumé
+                  Résumé
                   <Eye size={16} />
                 </button>
               </div>
