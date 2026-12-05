@@ -76,7 +76,7 @@ export default function ResumeModal({ onClose }) {
             <div className="group relative">
               <a
                 href={PDF_URL}
-                download="Bilal-Frontend-Engineer.pdf"
+                download="Bilal-Software-Engineer.pdf"
                 onClick={() => track('resume_downloaded')}
                 aria-label="Download résumé"
                 className={iconButtonClass}
