@@ -173,17 +173,6 @@ const PROJECTS = [
   },
   {
     num: '03',
-    tag: 'PROPERTY MANAGEMENT',
-    title: 'Real Estate',
-    description:
-      'A private management system for a town owner, tracking plot sales, customer installments, invoices, and plot inventory in one place.',
-    chips: ['React.js', 'Redux Toolkit', 'Axios', 'Tailwind CSS'],
-    ctas: [],
-    type: 'product',
-    image: { src: '/real-estate.jpg', alt: 'Real Estate property management dashboard' },
-  },
-  {
-    num: '04',
     tag: 'RESTAURANT POS & ORDERING',
     title: 'Chilli Boon',
     description:
