@@ -31,6 +31,26 @@ function UnleashIcon() {
   );
 }
 
+function SignalRIcon() {
+  return (
+    <svg
+      viewBox="0 0 24 24"
+      className="h-full w-full"
+      fill="none"
+      stroke="#59B4D9"
+      strokeWidth="2.2"
+      strokeLinecap="round"
+      aria-hidden
+    >
+      <circle cx="12" cy="12" r="1.7" fill="#59B4D9" stroke="none" />
+      <path d="M9.17 9.17 A4 4 0 0 0 9.17 14.83" />
+      <path d="M14.83 9.17 A4 4 0 0 1 14.83 14.83" />
+      <path d="M6.7 6.7 A7.5 7.5 0 0 0 6.7 17.3" />
+      <path d="M17.3 6.7 A7.5 7.5 0 0 1 17.3 17.3" />
+    </svg>
+  );
+}
+
 const groups = [
   {
     label: 'Core stack',
@@ -68,6 +88,7 @@ const groups = [
       { name: 'Unleash', custom: true },
       { name: 'Sentry', slug: 'sentry' },
       { name: 'PostHog', slug: 'posthog' },
+      { name: 'SignalR', custom: 'signalr' },
     ],
   },
 ];
@@ -107,7 +128,7 @@ export default function Skills() {
                         className="flex items-center gap-3 rounded-xl border border-zinc-200 dark:border-white/10 bg-white dark:bg-white/5 px-4 py-3"
                       >
                         <span className="h-10 w-10 shrink-0">
-                          {skill.custom ? <UnleashIcon /> : <TechIcon slug={skill.slug} />}
+                          {skill.custom === 'signalr' ? <SignalRIcon /> : skill.custom ? <UnleashIcon /> : <TechIcon slug={skill.slug} />}
                         </span>
                         <span className="font-sans text-sm font-semibold text-zinc-900 dark:text-zinc-100">
                           {skill.name}
