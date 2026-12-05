@@ -149,6 +149,10 @@ const PROJECTS = [
     ctas: [{ label: 'Visit COVIS AI', href: 'https://covis.ai/' }],
     type: 'product',
     image: { src: '/covis-ai.jpg', alt: 'COVIS AI, from the first outreach to the last sprint' },
+    gallery: [
+      { src: '/covis-conversations.jpg', alt: 'COVIS AI Client Conversations screen with live deal signals' },
+      { src: '/covis-proposals.jpg', alt: 'COVIS AI Proposal Details screen in Manage Proposals' },
+    ],
     showFullDescription: true,
   },
   {
@@ -162,6 +166,10 @@ const PROJECTS = [
     showFullDescription: true,
     type: 'product',
     image: { src: '/ogow-health.jpg', alt: 'Ogow Health, digital health platform' },
+    gallery: [
+      { src: '/ogow-home.jpg', alt: 'Ogow Health website homepage' },
+      { src: '/ogow-story.jpg', alt: 'Ogow Health website, Our Story page' },
+    ],
   },
   {
     num: '03',
@@ -291,7 +299,19 @@ function ProjectCard({ project }) {
               aria-hidden="true"
               className="absolute inset-0 h-full w-full scale-110 object-cover opacity-50 blur-md"
             />
-            {project.imageSecondary ? (
+            {project.gallery ? (
+              <div className="absolute inset-0 flex flex-col gap-3 p-5 md:p-6">
+                {[project.image, ...project.gallery].map((img) => (
+                  <div key={img.src} className="flex min-h-0 flex-1 items-center justify-center">
+                    <img
+                      src={img.src}
+                      alt={img.alt}
+                      className="max-h-full w-auto max-w-full border border-white/15 object-contain shadow-2xl"
+                    />
+                  </div>
+                ))}
+              </div>
+            ) : project.imageSecondary ? (
               <div className="absolute inset-0 flex flex-col items-center justify-center gap-3 p-5 md:p-6">
                 <img
                   src={project.image.src}
