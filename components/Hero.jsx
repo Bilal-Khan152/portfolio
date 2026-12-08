@@ -43,8 +43,10 @@ export default function Hero() {
           className="animate-fade-up mt-8 max-w-xl font-sans text-lg leading-relaxed text-zinc-600 dark:text-zinc-400"
           style={{ animationDelay: '240ms' }}
         >
-          Muhammad Bilal, software engineer building scalable, multi-tenant SaaS
-          systems for founders and product teams. Systems thinking and product
+          Muhammad Bilal, software engineer building production systems for
+          founders and product teams. Recent work includes a multi-tenant SaaS
+          platform used by 50+ companies and 100+ individuals, and a healthcare
+          platform with 500+ clinics registered. Systems thinking and product
           engineering guide the work: frontend depth, backend range, and AI in
           the loop, without losing the craft.
         </p>
