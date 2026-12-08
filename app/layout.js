@@ -28,12 +28,12 @@ const instrumentSerif = Instrument_Serif({
 export const metadata = {
   title: 'Muhammad Bilal - Software Engineer',
   description:
-    'Muhammad Bilal, software engineer in Lahore, Pakistan. Product engineering for multi-tenant SaaS and AI products, from interface to API.',
+    'Muhammad Bilal, software engineer in Lahore, Pakistan. Product engineering for AI-powered systems, from interface to API.',
   metadataBase: new URL('https://muhammad-bilal-engineer.vercel.app'),
   openGraph: {
     title: 'Muhammad Bilal - Software Engineer',
     description:
-      'Muhammad Bilal, software engineer in Lahore, Pakistan. Product engineering for multi-tenant SaaS and AI products, from interface to API.',
+      'Muhammad Bilal, software engineer in Lahore, Pakistan. Product engineering for AI-powered systems, from interface to API.',
     url: '/',
     siteName: 'Muhammad Bilal',
     images: [
@@ -50,7 +50,7 @@ export const metadata = {
     card: 'summary_large_image',
     title: 'Muhammad Bilal - Software Engineer',
     description:
-      'Muhammad Bilal, software engineer in Lahore, Pakistan. Product engineering for multi-tenant SaaS and AI products, from interface to API.',
+      'Muhammad Bilal, software engineer in Lahore, Pakistan. Product engineering for AI-powered systems, from interface to API.',
     images: ['/og-image.png'],
   },
 };

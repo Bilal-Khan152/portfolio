@@ -110,7 +110,7 @@ export default function Footer() {
                   MUHAMMAD BILAL · SOFTWARE &amp; PRODUCT ENGINEER
                 </p>
                 <p className="font-mono text-[11px] text-[#6B7280]">
-                  PRODUCT ENGINEERING · REACT · NEXT.JS
+                  PRODUCT ENGINEERING
                 </p>
               </div>
             </div>

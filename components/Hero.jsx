@@ -36,8 +36,7 @@ export default function Hero() {
           className="animate-fade-up mt-8 max-w-5xl font-sans text-[2.9rem] leading-[1.02] font-extrabold tracking-tight text-zinc-950 md:text-7xl lg:text-[5.4rem] dark:text-white"
           style={{ animationDelay: '120ms' }}
         >
-          Production software for <span className="text-outline">SaaS</span> and{' '}
-          <span className="text-outline">AI</span> products.
+          Production software for <span className="text-outline">AI-powered</span> systems.
         </h1>
 
         <p
