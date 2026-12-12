@@ -38,7 +38,7 @@ export const metadata = {
     siteName: 'Muhammad Bilal',
     images: [
       {
-        url: '/og-image.png',
+        url: '/og-image-v2.png',
         width: 1200,
         height: 630,
         alt: 'Muhammad Bilal - Software Engineer',
@@ -51,7 +51,7 @@ export const metadata = {
     title: 'Muhammad Bilal - Software Engineer',
     description:
       'Muhammad Bilal, software engineer in Lahore, Pakistan. Product engineering for AI-powered systems, from interface to API.',
-    images: ['/og-image.png'],
+    images: ['/og-image-v2.png'],
   },
 };
 
