@@ -173,6 +173,21 @@ const PROJECTS = [
   },
   {
     num: '03',
+    tag: 'OPEN SOURCE PRODUCT',
+    title: 'Globe At Once',
+    description:
+      'A free, open source world time product, built end to end from product decisions to launch. One page shows local time, working hours, holidays, and the best calling time for places around the world. 174 city pair pages bring people in from search.',
+    chips: ['Next.js', 'TypeScript', 'Tailwind CSS', 'Open Source'],
+    ctas: [
+      { label: 'Visit Globe At Once', href: 'https://globeatonce.vercel.app' },
+      { label: 'View on GitHub', href: 'https://github.com/Bilal-Khan152/globeatonce' },
+    ],
+    type: 'product',
+    image: { src: '/globe-at-once.png', alt: 'Globe At Once, before you message them, know their time' },
+    showFullDescription: true,
+  },
+  {
+    num: '04',
     tag: 'RESTAURANT POS & ORDERING',
     title: 'Chilli Boon',
     description:
