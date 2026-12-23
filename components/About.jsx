@@ -36,9 +36,9 @@ export default function About() {
                 <div className="md:col-span-2">
                   <div className="relative overflow-hidden aspect-[3/4] md:aspect-auto md:h-full">
                     <img
-                      src="/bilal-about.jpg"
+                      src="/bilal-desk.jpg"
                       alt="Muhammad Bilal"
-                      className="absolute inset-0 h-full w-full object-cover object-[center_30%] scale-105"
+                      className="absolute inset-0 h-full w-full object-cover scale-110"
                     />
                     <div className="absolute inset-x-0 bottom-0 flex h-1/2 items-end justify-between gap-2 bg-gradient-to-t from-black/90 via-black/40 to-transparent p-5">
                       <p className="font-sans font-bold text-white text-xl leading-tight">
