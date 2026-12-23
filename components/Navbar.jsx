@@ -1,6 +1,6 @@
 'use client';
 
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { Sun, Moon, Menu, X } from 'lucide-react';
 import { useTheme } from './theme';
 
@@ -15,6 +15,44 @@ const links = [
 export default function Navbar() {
   const { theme, toggle, mounted } = useTheme();
   const [open, setOpen] = useState(false);
+  const [active, setActive] = useState(null);
+
+  // Highlight the nav link for the section currently in view: the last
+  // section whose top has passed under the navbar. Hero = none active.
+  useEffect(() => {
+    const sections = links
+      .map((link) => document.getElementById(link.href.slice(1)))
+      .filter(Boolean);
+    let ticking = false;
+    const update = () => {
+      ticking = false;
+      const offset = 140;
+      let current = null;
+      for (const section of sections) {
+        if (section.getBoundingClientRect().top <= offset) {
+          current = `#${section.id}`;
+        }
+      }
+      const atBottom =
+        window.innerHeight + window.scrollY >=
+        document.documentElement.scrollHeight - 4;
+      if (atBottom) current = links[links.length - 1].href;
+      setActive(current);
+    };
+    const onScroll = () => {
+      if (!ticking) {
+        ticking = true;
+        requestAnimationFrame(update);
+      }
+    };
+    update();
+    window.addEventListener('scroll', onScroll, { passive: true });
+    window.addEventListener('resize', onScroll);
+    return () => {
+      window.removeEventListener('scroll', onScroll);
+      window.removeEventListener('resize', onScroll);
+    };
+  }, []);
 
   return (
     <header className="sticky top-0 z-50 border-b border-zinc-200 bg-white/80 backdrop-blur-md dark:border-white/10 dark:bg-[#09090B]/70">
@@ -33,7 +71,12 @@ export default function Navbar() {
             <a
               key={link.href}
               href={link.href}
-              className="font-sans text-sm font-medium text-zinc-700 transition-colors hover:text-lime-600 dark:text-zinc-300 dark:hover:text-lime-400"
+              aria-current={active === link.href ? 'true' : undefined}
+              className={`relative font-sans text-sm font-medium transition-colors after:absolute after:-bottom-1.5 after:left-0 after:h-0.5 after:bg-lime-500 after:transition-all after:duration-300 ${
+                active === link.href
+                  ? 'text-lime-600 after:w-full dark:text-lime-400'
+                  : 'text-zinc-700 after:w-0 hover:text-lime-600 dark:text-zinc-300 dark:hover:text-lime-400'
+              }`}
             >
               {link.label}
             </a>
@@ -75,7 +118,12 @@ export default function Navbar() {
                 <a
                   href={link.href}
                   onClick={() => setOpen(false)}
-                  className="block py-2.5 font-sans text-sm font-medium text-zinc-700 dark:text-zinc-300"
+                  aria-current={active === link.href ? 'true' : undefined}
+                  className={`block py-2.5 font-sans text-sm font-medium ${
+                    active === link.href
+                      ? 'text-lime-600 dark:text-lime-400'
+                      : 'text-zinc-700 dark:text-zinc-300'
+                  }`}
                 >
                   {link.label}
                 </a>

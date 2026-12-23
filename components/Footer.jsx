@@ -55,7 +55,8 @@ export default function Footer() {
                 feel <span className="text-[#A3E635]">simple.</span>
               </h2>
               <p className="text-[#A1A1AA] max-w-xl leading-relaxed mt-6">
-                Have a project or a product idea? Connect and see what can be built together.
+                Open to discussion on new product ideas, and to joining an ongoing product
+                that needs an engineer.
               </p>
 
               <div className="flex flex-wrap gap-3 mt-8">
