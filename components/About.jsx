@@ -38,7 +38,7 @@ export default function About() {
                     <img
                       src="/bilal-about.jpg"
                       alt="Muhammad Bilal"
-                      className="absolute inset-0 h-full w-full object-cover object-[center_30%]"
+                      className="absolute inset-0 h-full w-full object-cover object-[center_30%] scale-105"
                     />
                     <div className="absolute inset-x-0 bottom-0 flex h-1/2 items-end justify-between gap-2 bg-gradient-to-t from-black/90 via-black/40 to-transparent p-5">
                       <p className="font-sans font-bold text-white text-xl leading-tight">
